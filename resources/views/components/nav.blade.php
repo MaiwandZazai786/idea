@@ -7,19 +7,22 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
                 </svg>
             </div>
-            <ul tabindex="-1" class="menu menu-md dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                <li><a>Home</a></li>
-                <li><a>Contact Us</a></li>
-                <li><a>About Us</a></li>
+            <ul tabindex="-1"
+                class="menu menu-md dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 gap-2 shadow">
+                <li><a class="{{ request()->is('/') ? 'menu-active' : '' }}" href="/">Home</a></li>
+                <li><a class="{{ request()->is('contact-us') ? 'menu-active' : '' }}" href="/contact-us">Contact Us</a>
+                </li>
+                <li><a class="{{ request()->is('about-us') ? 'menu-active' : '' }}" href="/about-us">About Us</a></li>
             </ul>
         </div>
-        <a class="btn btn-ghost text-xl">Idea</a>
+        <a class="btn btn-ghost text-2xl">Idea</a>
     </div>
     <div class="navbar-center hidden lg:flex">
-        <ul class="menu menu-horizontal px-1">
-            <li><a>Home</a></li>
-            <li><a>Contact Us</a></li>
-            <li><a>About Us</a></li>
+        <ul class="menu menu-horizontal gap-2 px-1">
+            <li><a class="{{ request()->is('/') ? 'menu-active' : '' }}" href="/">Home</a></li>
+            <li><a class="{{ request()->is('contact-us') ? 'menu-active' : '' }}" href="/contact-us">Contact Us</a>
+            </li>
+            <li><a class="{{ request()->is('about-us') ? 'menu-active' : '' }}" href="/about-us">About Us</a></li>
         </ul>
     </div>
     <div class="navbar-end">

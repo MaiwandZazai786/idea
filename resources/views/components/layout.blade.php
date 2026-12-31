@@ -12,7 +12,7 @@
 
 <body>
     <x-nav></x-nav>
-    <main>
+    <main class="w-full px-4 sm:px-12 lg:px-50 max-w7xl mx-auto">
         {{ $slot }}
     </main>
 </body>
